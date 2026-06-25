@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<!-- saved from url=(0091)file:///C:/Users/bella.chrisantya/Downloads/bendahara_sistem_pencatatan_keuangan%20(2).html -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BENDAHARA - Sistem Pencatatan Keuangan</title>
+    <script src="./bendahara_sistem_pencatatan_keuangan (2)_files/saved_resource"></script>
+    <link rel="stylesheet" href="./bendahara_sistem_pencatatan_keuangan (2)_files/all.min.css">
+    <script src="./bendahara_sistem_pencatatan_keuangan (2)_files/xlsx.full.min.js.download"></script>
+    
+    <script>
+        tailwind.config = { theme: { extend: { colors: { primary: '#0ea5e9', success: '#10b981', danger: '#ef4444' } } } }
+    </script>
+    <style>
+        .view-section { display: none; }
+        .view-section.active { display: block; }
+        .custom-scrollbar::-webkit-scrollbar { height: 8px; width: 8px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: #f1f5f9; border-radius: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.inset-0{inset:0px}.z-10{z-index:10}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mr-2{margin-right:0.5rem}.mb-2{margin-bottom:0.5rem}.mt-2{margin-top:0.5rem}.mt-8{margin-top:2rem}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-screen{height:100vh}.w-64{width:16rem}.w-80{width:20rem}.w-96{width:24rem}.w-full{width:100%}.w-24{width:6rem}.flex-1{flex:1 1 0%}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-6{gap:1.5rem}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-t-2{border-top-width:2px}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-blue-100{--tw-border-opacity:1;border-color:rgb(219 234 254 / var(--tw-border-opacity, 1))}.border-emerald-100{--tw-border-opacity:1;border-color:rgb(209 250 229 / var(--tw-border-opacity, 1))}.border-red-100{--tw-border-opacity:1;border-color:rgb(254 226 226 / var(--tw-border-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-black\/50{background-color:rgb(0 0 0 / 0.5)}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-gray-200{--tw-bg-opacity:1;background-color:rgb(229 231 235 / var(--tw-bg-opacity, 1))}.bg-primary{--tw-bg-opacity:1;background-color:rgb(14 165 233 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-emerald-100{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.bg-gray-100{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.bg-red-100{--tw-bg-opacity:1;background-color:rgb(254 226 226 / var(--tw-bg-opacity, 1))}.p-2{padding:0.5rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-4{padding-left:1rem;padding-right:1rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.pb-2{padding-bottom:0.5rem}.text-left{text-align:left}.text-right{text-align:right}.font-sans{font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"}.text-2xl{font-size:1.5rem;line-height:2rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.capitalize{text-transform:capitalize}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-danger{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}.text-primary{--tw-text-opacity:1;color:rgb(14 165 233 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-success{--tw-text-opacity:1;color:rgb(16 185 129 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-blue-500{--tw-text-opacity:1;color:rgb(59 130 246 / var(--tw-text-opacity, 1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.text-red-500{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}.text-red-600{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}.text-red-800{--tw-text-opacity:1;color:rgb(153 27 27 / var(--tw-text-opacity, 1))}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.hover\:bg-blue-50:hover{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-200:hover{--tw-bg-opacity:1;background-color:rgb(229 231 235 / var(--tw-bg-opacity, 1))}.hover\:text-primary:hover{--tw-text-opacity:1;color:rgb(14 165 233 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}@media (min-width: 768px){.md\:flex{display:flex}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:p-8{padding:2rem}}@media (min-width: 1024px){.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}</style></head>
+<body class="bg-slate-50 text-slate-800 font-sans h-screen flex overflow-hidden">
+
+    <aside class="w-64 bg-white shadow-xl hidden md:flex flex-col z-10">
+        <div class="p-6 border-b border-slate-100"><h1 class="text-xl font-bold text-primary">BENDAHARA</h1></div>
+        <nav class="flex-1 p-4 space-y-2">
+            <button onclick="switchView(&#39;dashboard&#39;)" class="nav-btn w-full flex items-center gap-3 px-4 py-3 rounded-xl font-medium text-slate-600 hover:bg-blue-50 hover:text-primary"><i class="fa-solid fa-chart-pie"></i> Dashboard</button>
+            <button onclick="switchView(&#39;transactions&#39;)" class="nav-btn w-full flex items-center gap-3 px-4 py-3 rounded-xl font-medium text-slate-600 hover:bg-blue-50 hover:text-primary"><i class="fa-solid fa-money-bill-transfer"></i> Transaksi</button>
+            <button onclick="switchView(&#39;budgets&#39;)" class="nav-btn w-full flex items-center gap-3 px-4 py-3 rounded-xl font-medium text-slate-600 hover:bg-blue-50 hover:text-primary"><i class="fa-solid fa-bullseye"></i> Anggaran</button>
+            <button onclick="switchView(&#39;reports&#39;)" class="nav-btn w-full flex items-center gap-3 px-4 py-3 rounded-xl font-medium text-slate-600 hover:bg-blue-50 hover:text-primary"><i class="fa-solid fa-chart-line"></i> Laporan</button>
+        </nav>
+    </aside>
+
+    <main class="flex-1 flex flex-col h-screen overflow-hidden">
+        <div class="flex-1 overflow-y-auto p-4 md:p-8 custom-scrollbar">
+            <section id="view-dashboard" class="view-section">
+                <h2 class="text-2xl font-bold mb-6">Dashboard</h2>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                        <p class="text-sm text-slate-500">Sisa Dana</p>
+                        <h3 id="dash-balance" class="text-2xl font-bold text-primary">Rp 1.630.000</h3>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                        <p class="text-sm text-slate-500">Total Pemasukan</p>
+                        <h3 id="dash-income" class="text-2xl font-bold text-success">Rp 2.000.000</h3>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                        <p class="text-sm text-slate-500">Total Pengeluaran</p>
+                        <h3 id="dash-expense" class="text-2xl font-bold text-danger">Rp 370.000</h3>
+                    </div>
+                </div>
+            </section>
+
+            <section id="view-transactions" class="view-section">
+                <div class="flex justify-between mb-6">
+                    <h2 class="text-2xl font-bold">Transaksi</h2>
+                    <button onclick="openModal()" class="bg-primary text-white px-4 py-2 rounded-lg font-bold">+ Tambah</button>
+                </div>
+                <div class="bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden">
+                    <table class="w-full text-left">
+                        <thead class="bg-slate-50">
+                            <tr><th class="p-4">Tanggal</th><th class="p-4">Tipe</th><th class="p-4">Kategori</th><th class="p-4">Rincian</th><th class="p-4">Jumlah</th><th class="p-4">Aksi</th></tr>
+                        </thead>
+                        <tbody id="tx-body">
+                <tr class="border-b">
+                    <td class="p-4">25/06/26</td>
+                    <td class="p-4"><span class="px-2 py-1 rounded text-xs font-bold bg-emerald-100 text-emerald-800">PEMASUKAN</span></td>
+                    <td class="p-4">Subsidi MJ</td>
+                    <td class="p-4">subsidi </td>
+                    <td class="p-4 font-bold">Rp 2.000.000</td>
+                    <td class="p-4"><button onclick="editTransaction(1782377326690)" class="text-blue-500 mr-2 hover:underline">Edit</button><button onclick="deleteTx(1782377326690)" class="text-red-500 hover:underline">Hapus</button></td>
+                </tr>
+            
+                <tr class="border-b">
+                    <td class="p-4">25/06/26</td>
+                    <td class="p-4"><span class="px-2 py-1 rounded text-xs font-bold bg-red-100 text-red-800">PENGELUARAN</span></td>
+                    <td class="p-4">Seksi Acara</td>
+                    <td class="p-4">jalan2</td>
+                    <td class="p-4 font-bold">Rp 20.000</td>
+                    <td class="p-4"><button onclick="editTransaction(1782377344787)" class="text-blue-500 mr-2 hover:underline">Edit</button><button onclick="deleteTx(1782377344787)" class="text-red-500 hover:underline">Hapus</button></td>
+                </tr>
+            
+                <tr class="border-b">
+                    <td class="p-4">25/06/26</td>
+                    <td class="p-4"><span class="px-2 py-1 rounded text-xs font-bold bg-red-100 text-red-800">PENGELUARAN</span></td>
+                    <td class="p-4">Seksi Keamanan</td>
+                    <td class="p-4">penjaga</td>
+                    <td class="p-4 font-bold">Rp 20.000</td>
+                    <td class="p-4"><button onclick="editTransaction(1782377358715)" class="text-blue-500 mr-2 hover:underline">Edit</button><button onclick="deleteTx(1782377358715)" class="text-red-500 hover:underline">Hapus</button></td>
+                </tr>
+            
+                <tr class="border-b">
+                    <td class="p-4">25/06/26</td>
+                    <td class="p-4"><span class="px-2 py-1 rounded text-xs font-bold bg-red-100 text-red-800">PENGELUARAN</span></td>
+                    <td class="p-4">Seksi Acara</td>
+                    <td class="p-4">beli bola</td>
+                    <td class="p-4 font-bold">Rp 30.000</td>
+                    <td class="p-4"><button onclick="editTransaction(1782377381053)" class="text-blue-500 mr-2 hover:underline">Edit</button><button onclick="deleteTx(1782377381053)" class="text-red-500 hover:underline">Hapus</button></td>
+                </tr>
+            
+                <tr class="border-b">
+                    <td class="p-4">25/06/26</td>
+                    <td class="p-4"><span class="px-2 py-1 rounded text-xs font-bold bg-red-100 text-red-800">PENGELUARAN</span></td>
+                    <td class="p-4">Seksi Acara</td>
+                    <td class="p-4">beli air</td>
+                    <td class="p-4 font-bold">Rp 300.000</td>
+                    <td class="p-4"><button onclick="editTransaction(1782377390115)" class="text-blue-500 mr-2 hover:underline">Edit</button><button onclick="deleteTx(1782377390115)" class="text-red-500 hover:underline">Hapus</button></td>
+                </tr>
+            </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="view-budgets" class="view-section">
+                <h2 class="text-2xl font-bold mb-6">Anggaran per Kategori</h2>
+                <div id="budget-body" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"><div class="p-4 bg-white rounded shadow-sm border"><h4>Seksi Acara</h4><p class="font-bold">Anggaran: Rp 100.000</p><p class="text-red-500">Terpakai: Rp 350.000</p><p class="text-emerald-600">Sisa: Rp -250.000</p><button onclick="editBudget(&#39;Seksi Acara&#39;)" class="text-xs bg-gray-100 px-2 py-1 mt-2 rounded hover:bg-gray-200">Edit Anggaran</button></div><div class="p-4 bg-white rounded shadow-sm border"><h4>Seksi Konsumsi</h4><p class="font-bold">Anggaran: Rp 0</p><p class="text-red-500">Terpakai: Rp 0</p><p class="text-emerald-600">Sisa: Rp 0</p><button onclick="editBudget(&#39;Seksi Konsumsi&#39;)" class="text-xs bg-gray-100 px-2 py-1 mt-2 rounded hover:bg-gray-200">Edit Anggaran</button></div><div class="p-4 bg-white rounded shadow-sm border"><h4>Seksi Publikasi dan Dokumentasi</h4><p class="font-bold">Anggaran: Rp 0</p><p class="text-red-500">Terpakai: Rp 0</p><p class="text-emerald-600">Sisa: Rp 0</p><button onclick="editBudget(&#39;Seksi Publikasi dan Dokumentasi&#39;)" class="text-xs bg-gray-100 px-2 py-1 mt-2 rounded hover:bg-gray-200">Edit Anggaran</button></div><div class="p-4 bg-white rounded shadow-sm border"><h4>Seksi Perlengkapan dan Dekorasi</h4><p class="font-bold">Anggaran: Rp 100.000</p><p class="text-red-500">Terpakai: Rp 0</p><p class="text-emerald-600">Sisa: Rp 100.000</p><button onclick="editBudget(&#39;Seksi Perlengkapan dan Dekorasi&#39;)" class="text-xs bg-gray-100 px-2 py-1 mt-2 rounded hover:bg-gray-200">Edit Anggaran</button></div><div class="p-4 bg-white rounded shadow-sm border"><h4>Seksi Keamanan</h4><p class="font-bold">Anggaran: Rp 0</p><p class="text-red-500">Terpakai: Rp 20.000</p><p class="text-emerald-600">Sisa: Rp -20.000</p><button onclick="editBudget(&#39;Seksi Keamanan&#39;)" class="text-xs bg-gray-100 px-2 py-1 mt-2 rounded hover:bg-gray-200">Edit Anggaran</button></div><div class="p-4 bg-white rounded shadow-sm border"><h4>Seksi Dana Usaha</h4><p class="font-bold">Anggaran: Rp 0</p><p class="text-red-500">Terpakai: Rp 0</p><p class="text-emerald-600">Sisa: Rp 0</p><button onclick="editBudget(&#39;Seksi Dana Usaha&#39;)" class="text-xs bg-gray-100 px-2 py-1 mt-2 rounded hover:bg-gray-200">Edit Anggaran</button></div><div class="p-4 bg-white rounded shadow-sm border"><h4>SMKA</h4><p class="font-bold">Anggaran: Rp 0</p><p class="text-red-500">Terpakai: Rp 0</p><p class="text-emerald-600">Sisa: Rp 0</p><button onclick="editBudget(&#39;SMKA&#39;)" class="text-xs bg-gray-100 px-2 py-1 mt-2 rounded hover:bg-gray-200">Edit Anggaran</button></div><div class="p-4 bg-white rounded shadow-sm border"><h4>Sekretariat</h4><p class="font-bold">Anggaran: Rp 0</p><p class="text-red-500">Terpakai: Rp 0</p><p class="text-emerald-600">Sisa: Rp 0</p><button onclick="editBudget(&#39;Sekretariat&#39;)" class="text-xs bg-gray-100 px-2 py-1 mt-2 rounded hover:bg-gray-200">Edit Anggaran</button></div><div class="p-4 bg-white rounded shadow-sm border"><h4>Subsidi MJ</h4><p class="font-bold">Anggaran: Rp 0</p><p class="text-red-500">Terpakai: Rp 0</p><p class="text-emerald-600">Sisa: Rp 0</p><button onclick="editBudget(&#39;Subsidi MJ&#39;)" class="text-xs bg-gray-100 px-2 py-1 mt-2 rounded hover:bg-gray-200">Edit Anggaran</button></div><div class="p-4 bg-white rounded shadow-sm border"><h4>Partisipasi Jemaat</h4><p class="font-bold">Anggaran: Rp 0</p><p class="text-red-500">Terpakai: Rp 0</p><p class="text-emerald-600">Sisa: Rp 0</p><button onclick="editBudget(&#39;Partisipasi Jemaat&#39;)" class="text-xs bg-gray-100 px-2 py-1 mt-2 rounded hover:bg-gray-200">Edit Anggaran</button></div><div class="p-4 bg-white rounded shadow-sm border"><h4>Amplop</h4><p class="font-bold">Anggaran: Rp 0</p><p class="text-red-500">Terpakai: Rp 0</p><p class="text-emerald-600">Sisa: Rp 0</p><button onclick="editBudget(&#39;Amplop&#39;)" class="text-xs bg-gray-100 px-2 py-1 mt-2 rounded hover:bg-gray-200">Edit Anggaran</button></div></div>
+            </section>
+
+            <section id="view-reports" class="view-section active">
+                <div class="flex justify-between mb-6">
+                    <h2 class="text-2xl font-bold">Laporan Terperinci</h2>
+                    <button onclick="exportToExcel()" class="bg-emerald-600 text-white px-4 py-2 rounded-lg font-bold"><i class="fa-solid fa-file-excel mr-2"></i> Export Excel</button>
+                </div>
+                <div id="report-summary" class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <div class="bg-white p-4 rounded-xl border border-emerald-100 shadow-sm"><p class="text-xs text-slate-500">Total Pemasukan</p><p class="font-bold text-lg text-emerald-600">Rp 2.000.000</p></div>
+                <div class="bg-white p-4 rounded-xl border border-red-100 shadow-sm"><p class="text-xs text-slate-500">Total Pengeluaran</p><p class="font-bold text-lg text-red-600">Rp 370.000</p></div>
+                <div class="bg-white p-4 rounded-xl border border-blue-100 shadow-sm"><p class="text-xs text-slate-500">Sisa Saldo</p><p class="font-bold text-lg text-blue-600">Rp 1.630.000</p></div>
+            </div>
+                <div id="report-body" class="space-y-6">
+                <h3 class="font-bold text-lg capitalize mt-8 mb-4 border-b pb-2">pemasukan</h3>
+                
+                    <div class="bg-white p-4 rounded shadow-sm border mb-4">
+                        <h4 class="font-bold text-primary mb-2">Subsidi MJ</h4>
+                        <table class="w-full text-sm">
+                            <tbody><tr class="border-t"><td class="p-2 w-24">25/06/26</td><td class="p-2">subsidi </td><td class="p-2 text-right font-medium">Rp 2.000.000</td></tr>
+                            <tr class="border-t-2 font-bold"><td colspan="2" class="p-2 text-right">Total per Kategori:</td><td class="p-2 text-right">Rp 2.000.000</td></tr>
+                        </tbody></table>
+                    </div>
+                
+            
+                <h3 class="font-bold text-lg capitalize mt-8 mb-4 border-b pb-2">pengeluaran</h3>
+                
+                    <div class="bg-white p-4 rounded shadow-sm border mb-4">
+                        <h4 class="font-bold text-primary mb-2">Seksi Acara</h4>
+                        <table class="w-full text-sm">
+                            <tbody><tr class="border-t"><td class="p-2 w-24">25/06/26</td><td class="p-2">jalan2</td><td class="p-2 text-right font-medium">Rp 20.000</td></tr><tr class="border-t"><td class="p-2 w-24">25/06/26</td><td class="p-2">beli bola</td><td class="p-2 text-right font-medium">Rp 30.000</td></tr><tr class="border-t"><td class="p-2 w-24">25/06/26</td><td class="p-2">beli air</td><td class="p-2 text-right font-medium">Rp 300.000</td></tr>
+                            <tr class="border-t-2 font-bold"><td colspan="2" class="p-2 text-right">Total per Kategori:</td><td class="p-2 text-right">Rp 350.000</td></tr>
+                        </tbody></table>
+                    </div>
+                
+                    <div class="bg-white p-4 rounded shadow-sm border mb-4">
+                        <h4 class="font-bold text-primary mb-2">Seksi Keamanan</h4>
+                        <table class="w-full text-sm">
+                            <tbody><tr class="border-t"><td class="p-2 w-24">25/06/26</td><td class="p-2">penjaga</td><td class="p-2 text-right font-medium">Rp 20.000</td></tr>
+                            <tr class="border-t-2 font-bold"><td colspan="2" class="p-2 text-right">Total per Kategori:</td><td class="p-2 text-right">Rp 20.000</td></tr>
+                        </tbody></table>
+                    </div>
+                
+            </div>
+            </section>
+        </div>
+    </main>
+
+    <div id="modal" class="fixed inset-0 bg-black/50 hidden flex items-center justify-center">
+        <div class="bg-white p-8 rounded-2xl w-96">
+            <h3 id="modal-title" class="text-lg font-bold mb-4">Transaksi</h3>
+            <form id="form-tx" onsubmit="saveTransaction(event)">
+                <input type="hidden" id="edit-id">
+                <select id="type" onchange="updateCategories()" class="w-full mb-4 p-2 border rounded"><option value="pemasukan">Pemasukan</option><option value="pengeluaran">Pengeluaran</option></select>
+                <input type="date" id="date" required="" class="w-full mb-4 p-2 border rounded">
+                <select id="category" class="w-full mb-4 p-2 border rounded"></select>
+                <input type="text" id="note" placeholder="Rincian" required="" class="w-full mb-4 p-2 border rounded">
+                <input type="text" id="amount" placeholder="Jumlah" required="" class="w-full mb-4 p-2 border rounded" onkeyup="formatInput(this)">
+                <button class="w-full bg-primary text-white p-2 rounded">Simpan</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="budget-modal" class="fixed inset-0 bg-black/50 hidden flex items-center justify-center">
+        <div class="bg-white p-8 rounded-2xl w-80">
+            <h3 class="text-lg font-bold mb-4" id="budget-title-modal">Edit Anggaran</h3>
+            <input type="hidden" id="budget-cat-edit">
+            <input type="text" id="budget-val-edit" placeholder="Jumlah Anggaran" class="w-full mb-4 p-2 border rounded" onkeyup="formatInput(this)">
+            <div class="flex gap-2">
+                <button onclick="closeBudgetModal()" class="w-full bg-gray-200 p-2 rounded">Batal</button>
+                <button onclick="saveBudgetFromModal()" class="w-full bg-primary text-white p-2 rounded">Simpan</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let transactions = JSON.parse(localStorage.getItem('txs')) || [];
+        let budgets = JSON.parse(localStorage.getItem('buds')) || { 'Seksi Acara': 0, 'Seksi Konsumsi': 0, 'Seksi Publikasi dan Dokumentasi': 0, 'Seksi Perlengkapan dan Dekorasi': 0, 'Seksi Keamanan': 0, 'Seksi Dana Usaha': 0, 'SMKA': 0, 'Sekretariat': 0, 'Subsidi MJ': 0, 'Partisipasi Jemaat': 0, 'Amplop': 0 };
+        
+        const catMap = {
+            pemasukan: ['Seksi Dana Usaha', 'Subsidi MJ', 'Partisipasi Jemaat', 'Amplop'],
+            pengeluaran: ['Seksi Acara', 'Seksi Konsumsi', 'Seksi Publikasi dan Dokumentasi', 'Seksi Perlengkapan dan Dekorasi', 'Seksi Keamanan', 'SMKA', 'Sekretariat', 'Seksi Dana Usaha']
+        };
+
+        function formatRupiah(num) { return 'Rp ' + num.toLocaleString('id-ID'); }
+        
+        function formatDateDisplay(d) { 
+            const date = new Date(d);
+            const day = String(date.getDate()).padStart(2, '0');
+            const month = String(date.getMonth() + 1).padStart(2, '0');
+            const year = String(date.getFullYear()).slice(-2);
+            return `${day}/${month}/${year}`;
+        }
+
+        function formatInput(el) { 
+            let v = el.value.replace(/\D/g, ''); 
+            el.value = v ? parseInt(v).toLocaleString('id-ID') : ''; 
+        }
+
+        function updateCategories() {
+            const type = document.getElementById('type').value;
+            const cats = catMap[type] || [];
+            document.getElementById('category').innerHTML = cats.map(c => `<option value="${c}">${c}</option>`).join('');
+        }
+
+        function saveTransaction(e) {
+            e.preventDefault();
+            const id = document.getElementById('edit-id').value;
+            const amount = parseInt(document.getElementById('amount').value.replace(/\D/g, ''));
+            const data = { id: id ? parseInt(id) : Date.now(), type: document.getElementById('type').value, date: document.getElementById('date').value, category: document.getElementById('category').value, note: document.getElementById('note').value, amount: amount };
+            if(id) transactions = transactions.map(t => t.id == id ? data : t);
+            else transactions.push(data);
+            localStorage.setItem('txs', JSON.stringify(transactions));
+            document.getElementById('modal').classList.add('hidden');
+            renderAll();
+        }
+
+        function openModal() {
+            document.getElementById('edit-id').value = '';
+            document.getElementById('date').valueAsDate = new Date();
+            document.getElementById('amount').value = '';
+            updateCategories();
+            document.getElementById('modal').classList.remove('hidden');
+        }
+
+        function editTransaction(id) {
+            const t = transactions.find(x => x.id == id);
+            document.getElementById('edit-id').value = t.id;
+            document.getElementById('type').value = t.type;
+            updateCategories();
+            document.getElementById('date').value = t.date;
+            document.getElementById('category').value = t.category;
+            document.getElementById('note').value = t.note;
+            document.getElementById('amount').value = t.amount.toLocaleString('id-ID');
+            document.getElementById('modal').classList.remove('hidden');
+        }
+
+        function editBudget(c) {
+            document.getElementById('budget-cat-edit').value = c;
+            document.getElementById('budget-val-edit').value = budgets[c].toLocaleString('id-ID');
+            document.getElementById('budget-modal').classList.remove('hidden');
+        }
+
+        function closeBudgetModal() { document.getElementById('budget-modal').classList.add('hidden'); }
+        function saveBudgetFromModal() {
+            const cat = document.getElementById('budget-cat-edit').value;
+            const val = parseInt(document.getElementById('budget-val-edit').value.replace(/\D/g, ''));
+            budgets[cat] = val;
+            localStorage.setItem('buds', JSON.stringify(budgets));
+            closeBudgetModal();
+            renderAll();
+        }
+
+        function renderAll() {
+            let inc = transactions.filter(t => t.type == 'pemasukan').reduce((a,b) => a + b.amount, 0);
+            let exp = transactions.filter(t => t.type == 'pengeluaran').reduce((a,b) => a + b.amount, 0);
+            document.getElementById('dash-balance').innerText = formatRupiah(inc - exp);
+            document.getElementById('dash-income').innerText = formatRupiah(inc);
+            document.getElementById('dash-expense').innerText = formatRupiah(exp);
+
+            document.getElementById('tx-body').innerHTML = transactions.map(t => `
+                <tr class="border-b">
+                    <td class="p-4">${formatDateDisplay(t.date)}</td>
+                    <td class="p-4"><span class="px-2 py-1 rounded text-xs font-bold ${t.type=='pemasukan'?'bg-emerald-100 text-emerald-800':'bg-red-100 text-red-800'}">${t.type.toUpperCase()}</span></td>
+                    <td class="p-4">${t.category}</td>
+                    <td class="p-4">${t.note}</td>
+                    <td class="p-4 font-bold">${formatRupiah(t.amount)}</td>
+                    <td class="p-4"><button onclick="editTransaction(${t.id})" class="text-blue-500 mr-2 hover:underline">Edit</button><button onclick="deleteTx(${t.id})" class="text-red-500 hover:underline">Hapus</button></td>
+                </tr>
+            `).join('');
+
+            document.getElementById('budget-body').innerHTML = Object.keys(budgets).map(c => {
+                let spent = transactions.filter(t => t.category == c && t.type == 'pengeluaran').reduce((a,b) => a + b.amount, 0);
+                return `<div class="p-4 bg-white rounded shadow-sm border"><h4>${c}</h4><p class="font-bold">Anggaran: ${formatRupiah(budgets[c])}</p><p class="text-red-500">Terpakai: ${formatRupiah(spent)}</p><p class="text-emerald-600">Sisa: ${formatRupiah(budgets[c] - spent)}</p><button onclick="editBudget('${c}')" class="text-xs bg-gray-100 px-2 py-1 mt-2 rounded hover:bg-gray-200">Edit Anggaran</button></div>`;
+            }).join('');
+
+            renderReports();
+        }
+
+        function renderReports() {
+            let inc = transactions.filter(t => t.type == 'pemasukan').reduce((a,b) => a + b.amount, 0);
+            let exp = transactions.filter(t => t.type == 'pengeluaran').reduce((a,b) => a + b.amount, 0);
+            
+            document.getElementById('report-summary').innerHTML = `
+                <div class="bg-white p-4 rounded-xl border border-emerald-100 shadow-sm"><p class="text-xs text-slate-500">Total Pemasukan</p><p class="font-bold text-lg text-emerald-600">${formatRupiah(inc)}</p></div>
+                <div class="bg-white p-4 rounded-xl border border-red-100 shadow-sm"><p class="text-xs text-slate-500">Total Pengeluaran</p><p class="font-bold text-lg text-red-600">${formatRupiah(exp)}</p></div>
+                <div class="bg-white p-4 rounded-xl border border-blue-100 shadow-sm"><p class="text-xs text-slate-500">Sisa Saldo</p><p class="font-bold text-lg text-blue-600">${formatRupiah(inc - exp)}</p></div>
+            `;
+
+            const container = document.getElementById('report-body');
+            const sorted = [...transactions].sort((a,b) => new Date(a.date) - new Date(b.date));
+            const cats = { pemasukan: {}, pengeluaran: {} };
+            sorted.forEach(t => {
+                if(!cats[t.type][t.category]) cats[t.type][t.category] = [];
+                cats[t.type][t.category].push(t);
+            });
+
+            container.innerHTML = ['pemasukan', 'pengeluaran'].map(type => `
+                <h3 class="font-bold text-lg capitalize mt-8 mb-4 border-b pb-2">${type}</h3>
+                ${Object.keys(cats[type]).length > 0 ? Object.keys(cats[type]).map(cat => {
+                    const subTotal = cats[type][cat].reduce((sum, t) => sum + t.amount, 0);
+                    return `
+                    <div class="bg-white p-4 rounded shadow-sm border mb-4">
+                        <h4 class="font-bold text-primary mb-2">${cat}</h4>
+                        <table class="w-full text-sm">
+                            ${cats[type][cat].map(t => `<tr class="border-t"><td class="p-2 w-24">${formatDateDisplay(t.date)}</td><td class="p-2">${t.note}</td><td class="p-2 text-right font-medium">${formatRupiah(t.amount)}</td></tr>`).join('')}
+                            <tr class="border-t-2 font-bold"><td colspan="2" class="p-2 text-right">Total per Kategori:</td><td class="p-2 text-right">${formatRupiah(subTotal)}</td></tr>
+                        </table>
+                    </div>
+                `}).join('') : '<p class="text-slate-400 italic">Belum ada transaksi</p>'}
+            `).join('');
+        }
+
+        function deleteTx(id) { if(confirm('Hapus transaksi ini?')) { transactions = transactions.filter(t => t.id != id); localStorage.setItem('txs', JSON.stringify(transactions)); renderAll(); } }
+        function switchView(id) { document.querySelectorAll('.view-section').forEach(s => s.classList.remove('active')); document.getElementById('view-'+id).classList.add('active'); }
+        
+        function formatDateExport(dateStr) {
+            const date = new Date(dateStr);
+            const day = String(date.getDate()).padStart(2, '0');
+            const month = String(date.getMonth() + 1).padStart(2, '0');
+            const year = String(date.getFullYear()).slice(-2);
+            return `${day}/${month}/${year}`;
+        }
+
+        function exportToExcel() {
+            const wb = XLSX.utils.book_new();
+            
+            let inc = transactions.filter(t => t.type == 'pemasukan').reduce((a,b) => a + b.amount, 0);
+            let exp = transactions.filter(t => t.type == 'pengeluaran').reduce((a,b) => a + b.amount, 0);
+
+            const summary = [
+                { Item: "Total Pemasukan", Jumlah: inc },
+                { Item: "Total Pengeluaran", Jumlah: exp },
+                { Item: "Sisa Saldo", Jumlah: (inc - exp) }
+            ];
+            XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(summary), "Ringkasan");
+            
+            ['pemasukan', 'pengeluaran'].forEach(type => {
+                let exportData = [];
+                const categories = [...new Set(transactions.filter(t => t.type == type).map(t => t.category))];
+                let grandTotal = 0;
+
+                categories.forEach(cat => {
+                    const catTxs = transactions.filter(t => t.type == type && t.category == cat);
+                    let catTotal = 0;
+                    catTxs.forEach(t => {
+                        exportData.push({ "Kategori": cat, "Tanggal": formatDateExport(t.date), "Rincian": t.note, "Jumlah": t.amount });
+                        catTotal += t.amount;
+                    });
+                    exportData.push({ "Kategori": "TOTAL " + cat.toUpperCase(), "Tanggal": "", "Rincian": "", "Jumlah": catTotal });
+                    grandTotal += catTotal;
+                });
+                
+                exportData.push({ "Kategori": "TOTAL KESELURUHAN", "Tanggal": "", "Rincian": "", "Jumlah": grandTotal });
+                XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(exportData), type.charAt(0).toUpperCase() + type.slice(1));
+            });
+            XLSX.writeFile(wb, "Laporan_Keuangan.xlsx");
+        }
+        window.onload = renderAll;
+    </script>
+
+</body></html>
